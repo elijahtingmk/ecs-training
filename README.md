@@ -73,7 +73,7 @@ The site features:
 - **Primary Program:** PRisMA Stage I LEO26 Screen (4-hour HRD Corp claimable course)
 - **Earned Leadership™** secondary offering
 - **Who We Serve** target audiences
-- **Credentials** (DOSH PTP/ASV-053/26, HRD Corp Accredited Trainer)
+- **Credentials** (DOSH PTP/ASV-053/26 · Ting Moi Kieng, HRD Corp Accredited Trainer)
 - **Contact** section with email
 
 ### Brand Guidelines
