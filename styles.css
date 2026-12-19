@@ -1411,3 +1411,80 @@ a:focus {
         font-size: 1rem;
     }
 }
+
+/* PRisMA explainer articles */
+.explainer-lang {
+    margin: -1.5rem 0 0;
+    color: var(--ink-muted);
+}
+
+.explainer-body h2:first-child {
+    margin-top: 0;
+}
+
+.explainer-steps {
+    margin: 1.5rem 0 1.5rem 1.25rem;
+}
+
+.explainer-steps li {
+    margin-bottom: 1rem;
+    line-height: 1.7;
+}
+
+.explainer-table-wrap {
+    overflow-x: auto;
+    margin: 1.5rem 0 2rem;
+}
+
+.explainer-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--paper-bright);
+}
+
+.explainer-table th,
+.explainer-table td {
+    padding: 0.75rem;
+    text-align: left;
+    border: 1px solid var(--line-warm);
+    vertical-align: top;
+}
+
+.explainer-table th {
+    background-color: var(--navy-base);
+    color: var(--paper-bright);
+    font-weight: 600;
+}
+
+.explainer-table tbody tr:nth-child(even) {
+    background-color: var(--paper);
+}
+
+.explainer-quote {
+    border-left: 3px solid var(--gold);
+    padding-left: 1rem;
+    margin: 1.5rem 0;
+    color: var(--ink-muted);
+    font-style: italic;
+}
+
+.explainer-faq {
+    margin: 1.5rem 0 2.5rem;
+}
+
+.explainer-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.5rem 0 2rem;
+}
+
+@media (max-width: 768px) {
+    .explainer-cta {
+        flex-direction: column;
+    }
+
+    .explainer-cta .btn {
+        width: 100%;
+    }
+}
