@@ -911,6 +911,35 @@ a:focus {
     line-height: 1.7;
 }
 
+.catalogue-intro:has(+ .assessment-only-line) {
+    margin-bottom: 1rem;
+}
+
+.assessment-only-line {
+    max-width: 800px;
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+    color: var(--ink-muted);
+    line-height: 1.7;
+}
+
+.quiet-crosslink {
+    margin: 2.5rem 0 0;
+    font-size: 0.95rem;
+    color: var(--ink-light);
+    line-height: 1.6;
+}
+
+.quiet-crosslink a {
+    color: var(--ink-muted);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.quiet-crosslink a:hover {
+    color: var(--gold-dark);
+}
+
 .course-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
