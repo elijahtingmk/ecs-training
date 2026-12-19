@@ -1423,9 +1423,13 @@ a:focus {
 }
 
 .explainer-lang a,
-.explainer-body a {
+.explainer-body a:not(.btn) {
     text-decoration: underline;
     text-underline-offset: 0.15em;
+}
+
+.explainer-body a.btn {
+    text-decoration: none;
 }
 
 .explainer-body h2:first-child {
