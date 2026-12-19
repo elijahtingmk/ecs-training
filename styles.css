@@ -1414,8 +1414,18 @@ a:focus {
 
 /* PRisMA explainer articles */
 .explainer-lang {
-    margin: -1.5rem 0 0;
-    color: var(--ink-muted);
+    margin: 0 0 1.5rem;
+    color: var(--ink);
+}
+
+.explainer-body .explainer-lang {
+    margin: 1.5rem 0 1rem;
+}
+
+.explainer-lang a,
+.explainer-body a {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
 }
 
 .explainer-body h2:first-child {
@@ -1434,6 +1444,14 @@ a:focus {
 .explainer-table-wrap {
     overflow-x: auto;
     margin: 1.5rem 0 2rem;
+    -webkit-overflow-scrolling: touch;
+}
+
+.explainer-table-hint {
+    display: none;
+    margin: 0 0 0.5rem;
+    font-size: 0.9rem;
+    color: var(--ink-muted);
 }
 
 .explainer-table {
@@ -1486,5 +1504,13 @@ a:focus {
 
     .explainer-cta .btn {
         width: 100%;
+    }
+
+    .explainer-table-hint {
+        display: block;
+    }
+
+    .explainer-table {
+        min-width: 36rem;
     }
 }
