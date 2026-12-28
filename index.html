@@ -47,15 +47,16 @@
                         <img src="/ecs-header-lockup-light.svg" alt="ECS Training &amp; Consultancy" height="44" class="header-logo">
                     </a>
                 </div>
-                <nav class="header-nav" id="headerNav">
+                <nav class="header-nav" id="headerNav" aria-label="Primary">
+                    <a href="/prisma-assessment/" class="nav-link">PRisMA Assessment</a>
+                    <a href="/courses/" class="nav-link">Courses</a>
+                    <a href="/is-prisma-mandatory-malaysia/" class="nav-link">PRisMA Guide</a>
                     <a href="#credentials" class="nav-link">Credentials</a>
-                    <a href="/courses/" class="nav-link">Solutions</a>
-                    <a href="#contact" class="nav-link">Contact</a>
                 </nav>
                 <div class="header-cta">
                     <a href="#contact" class="btn btn-primary-small">Enquire</a>
                 </div>
-                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-controls="headerNav" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -70,10 +71,10 @@
             <div class="hero-content">
                 <div class="hero-kicker">Training & Development</div>
                 <h1 class="hero-title">PRisMA Psychosocial Risk Assessment and Workplace Resilience Training</h1>
-                <p class="hero-lede">ECS Training & Consultancy offers HRD Corp claimable programmes — a half-day workplace resilience course that includes a PRisMA Stage I screen (LEO26), and Earned Leadership™ — plus PTP-led full PRisMA cycle engagements for employers across Malaysia who need Stages I–III.</p>
+                <p class="hero-lede">ECS Training &amp; Consultancy works with employers across Malaysia on workplace resilience training, PRisMA psychosocial risk assessment, and executive leadership development.</p>
                 <div class="hero-actions">
-                    <a href="/courses/workplace-resilience-leo26/" class="btn btn-primary">Enquire about the half-day course</a>
-                    <a href="/courses/earned-leadership/" class="btn btn-secondary">Explore Earned Leadership™</a>
+                    <a href="#roadmap" class="btn btn-primary">See how to start</a>
+                    <a href="#contact" class="btn btn-secondary">Enquire now</a>
                 </div>
             </div>
             <div class="hero-accent"></div>
@@ -108,8 +109,41 @@
         </div>
     </section>
 
+    <!-- Employer Roadmap -->
+    <section id="roadmap" class="roadmap-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-kicker">Employer roadmap</span>
+                How employers work with us
+            </h2>
+            <p class="roadmap-intro">Three clear paths. Choose the one that matches the work you need to start.</p>
+            <div class="roadmap-grid">
+                <article class="roadmap-card">
+                    <div class="roadmap-number">01 · Start with HRD Corp levy (Half-day / 4 hours)</div>
+                    <h3>Workplace Resilience for Psychosocial Risk</h3>
+                    <p class="roadmap-offer">HRD Corp claimable.</p>
+                    <p>Employees learn practical workplace resilience skills and complete the PRisMA Stage I screen (LEO26) during the session (no in-course LEO26 feedback or report).</p>
+                    <a href="/courses/workplace-resilience-leo26/" class="btn btn-primary">View half-day course</a>
+                </article>
+                <article class="roadmap-card">
+                    <div class="roadmap-number">02 · Complete DOSH compliance (Stages I–III)</div>
+                    <h3>Full PRisMA Assessment Cycle</h3>
+                    <p>Led by a DOSH Psychosocial Trained Person (PTP): PRisMA Stage I screen (LEO26), Stage II where indicated, and the Stage III PRiMA action plan.</p>
+                    <a href="/prisma-assessment/" class="btn btn-primary">View full PRisMA cycle</a>
+                </article>
+                <article class="roadmap-card">
+                    <div class="roadmap-number">03 · Build leadership capability (14 hours)</div>
+                    <h3>Earned Leadership™</h3>
+                    <p class="roadmap-offer">HRD Corp claimable.</p>
+                    <p>Decision, Communication, and Aura for managers and senior leaders.</p>
+                    <a href="/courses/earned-leadership/" class="btn btn-primary">View executive programme</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
     <!-- Primary Program Section -->
-    <section id="programs" class="program-section">
+    <section id="half-day-course" class="program-section">
         <div class="container">
             <h2 class="section-title">
                 <span class="section-kicker">Half-day course</span>
@@ -149,14 +183,11 @@
                     <h4>Why psychosocial risk screening matters</h4>
                     <ul class="compliance-list">
                         <li>Malaysian employers have a duty under OSHA 1994 (section 18B) to assess workplace safety and health risks and put controls in place where needed.</li>
-                        <li>DOSH PRisMA 2024 guides employers on screening psychosocial risks and then managing them in a structured way.</li>
-                        <li>Stage I (LEO26) screens how work design and support relate to psychosocial risk (Job Control, Work Demand, Job Support).</li>
-                        <li>Screening is the first step — it does not replace later assessment, control actions, or reassessment where risk is High.</li>
-                        <li>Appointing a Psychosocial Trained Person (PTP) helps employers run PRisMA properly and keep confidential records.</li>
-                        <li>This half-day course includes a LEO26 screen for HRD levy convenience, plus PR6 workplace resilience skills — it is not a full organisational PRisMA cycle.</li>
+                        <li>The PRisMA Stage I screen (LEO26) covers how work design and support relate to psychosocial risk (Job Control, Work Demand, Job Support).</li>
+                        <li>This half-day course is a claimable start. It is not a full organisational PRisMA cycle.</li>
                     </ul>
                     
-                    <p class="dossier-note"><strong>Need the full PRisMA cycle?</strong> The full PRisMA engagement covers the PRisMA Stage I screen (LEO26), Stage II where indicated, and the Stage III PRiMA action plan. Training is not implied in the assessment fee. <a href="/prisma-assessment/">Read about the full PRisMA cycle</a>.</p>
+                    <p class="dossier-note"><strong>Need Stages I–III?</strong> See the full PRisMA cycle below, or <a href="/prisma-assessment/">read the engagement page</a>.</p>
                 </div>
 
                 <div class="dossier-cta">
@@ -173,7 +204,25 @@
                 <span class="section-kicker">PTP compliance engagement</span>
                 Full PRisMA Cycle
             </h2>
-            <p class="cycle-summary">Need Stages I–III, not only a Stage I screen? We support employers with a PTP-led PRisMA cycle covering the PRisMA Stage I screen (LEO26), Stage II where indicated, and the Stage III PRiMA action plan. Training is not implied in the assessment fee. <a href="/prisma-assessment/">Read about the full PRisMA cycle</a>.</p>
+            <p class="cycle-summary">For employers who need Stages I–III, not only a Stage I screen. A DOSH Psychosocial Trained Person (PTP) leads the engagement.</p>
+            <ol class="cycle-strip">
+                <li class="cycle-step">
+                    <span class="cycle-stage">Stage I</span>
+                    <p>PRisMA Stage I screen (LEO26) across your workforce.</p>
+                </li>
+                <li class="cycle-step">
+                    <span class="cycle-stage">Stage II</span>
+                    <p>Deeper psychosocial risk assessment where Stage I indicates elevated risk.</p>
+                </li>
+                <li class="cycle-step">
+                    <span class="cycle-stage">Stage III</span>
+                    <p>Written PRiMA action plan for leadership and OSH follow-through.</p>
+                </li>
+            </ol>
+            <div class="cycle-actions">
+                <a href="/prisma-assessment/" class="btn btn-primary">View full PRisMA cycle</a>
+                <a href="#contact" class="cycle-quiet">Enquire</a>
+            </div>
         </div>
     </section>
 
@@ -222,12 +271,12 @@
             </h2>
             <div class="serve-grid">
                 <div class="serve-card">
-                    <h3>Organizations</h3>
-                    <p>Companies addressing workplace resilience and psychosocial risk for employees, or exploring leadership philosophy for organizational culture.</p>
+                    <h3>Organisations</h3>
+                    <p>Companies addressing workplace resilience and psychosocial risk for employees, or exploring leadership philosophy for organisational culture.</p>
                 </div>
                 <div class="serve-card">
-                    <h3>HR & L&D Teams</h3>
-                    <p>Human resources and learning professionals implementing workplace resilience programs and psychosocial risk management.</p>
+                    <h3>HR &amp; L&amp;D Teams</h3>
+                    <p>Human resources and learning professionals implementing workplace resilience programmes and psychosocial risk management.</p>
                 </div>
                 <div class="serve-card">
                     <h3>Employees & Teams</h3>
@@ -249,7 +298,7 @@
                 Get In Touch
             </h2>
             <div class="contact-content">
-                <p class="contact-intro">Ready to invest in workplace resilience training or leadership philosophy? Contact us to discuss how our programs can support your organizational goals.</p>
+                <p class="contact-intro">Tell us the service you want, your headcount, and where the work would take place. We will reply with a proposal.</p>
                 <p class="service-line">On-site or remote across Malaysia</p>
 
                 <div class="enquiry-layout">
@@ -316,8 +365,8 @@
                 </div>
 
                 <div class="contact-note">
-                    <p>Whether you're interested in our half-day Workplace Resilience course (HRD Corp claimable with PRisMA Stage I screen (LEO26)), a full PRisMA cycle PTP engagement (Stages I–III compliance), Earned Leadership™ for your organization, or have questions about our programs, we're here to help.</p>
-                    <p><a href="/courses/">Browse all solutions</a></p>
+                    <p>Whether you need the half-day Workplace Resilience course (HRD Corp claimable, with a PRisMA Stage I screen (LEO26)), a full PRisMA cycle, Earned Leadership™, or have a question about our programmes, we are here to help.</p>
+                    <p><a href="/courses/">Browse all courses</a></p>
                 </div>
             </div>
         </div>
@@ -331,6 +380,12 @@
                     <p class="footer-legal">ECS Training & Consultancy Sdn. Bhd. · 202601002650 (1664747-T)</p>
                     <p class="footer-year">&copy; 2026</p>
                 </div>
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="/prisma-assessment/">PRisMA Assessment</a>
+                    <a href="/courses/">Courses</a>
+                    <a href="/is-prisma-mandatory-malaysia/">PRisMA Guide</a>
+                    <a href="#credentials">Credentials</a>
+                </nav>
                 <div class="footer-contact">
                     <a href="mailto:info@ecstraining.com.my">info@ecstraining.com.my</a>
                 </div>
@@ -404,8 +459,9 @@
         const headerNav = document.getElementById('headerNav');
         
         navToggle.addEventListener('click', () => {
-            headerNav.classList.toggle('active');
+            const open = headerNav.classList.toggle('active');
             navToggle.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
 
         // Close mobile nav when clicking a link
@@ -413,6 +469,7 @@
             link.addEventListener('click', () => {
                 headerNav.classList.remove('active');
                 navToggle.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
             });
         });
 

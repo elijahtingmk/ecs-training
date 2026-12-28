@@ -36,6 +36,11 @@
     --transition: all 0.2s ease;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+}
+
 body {
     font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
     line-height: 1.65;
@@ -129,6 +134,11 @@ a:focus {
     color: var(--paper-bright);
 }
 
+.btn:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
 .btn-primary-small {
     background-color: var(--navy-base);
     color: var(--paper-bright);
@@ -217,8 +227,9 @@ a:focus {
 
 .header-nav {
     display: flex;
-    gap: clamp(1rem, 2vw, 2rem);
+    gap: clamp(0.85rem, 1.6vw, 1.75rem);
     align-items: center;
+    margin-left: auto;
 }
 
 .nav-link {
@@ -226,24 +237,57 @@ a:focus {
     font-weight: 500;
     color: var(--ink-muted);
     transition: var(--transition);
+    padding: 0.35rem 0;
 }
 
 .nav-link:hover {
     color: var(--gold);
 }
 
+.nav-link:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+    color: var(--ink);
+}
+
+.nav-link[aria-current="page"] {
+    color: var(--ink);
+    font-weight: 600;
+    box-shadow: inset 0 -2px 0 var(--gold);
+}
+
 .header-cta {
     flex-shrink: 0;
+}
+
+.header-cta .btn-primary-small {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-cta .btn-primary-small:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
 }
 
 .nav-toggle {
     display: none;
     flex-direction: column;
+    justify-content: center;
     gap: 4px;
     background: none;
     border: none;
     cursor: pointer;
     padding: 0.5rem;
+    min-width: 44px;
+    min-height: 44px;
+}
+
+.nav-toggle:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
 }
 
 .nav-toggle span {
@@ -767,6 +811,10 @@ a:focus {
         height: 36px;
     }
     
+    .header-content {
+        position: relative;
+    }
+
     .header-nav {
         display: none;
         position: absolute;
@@ -777,8 +825,9 @@ a:focus {
         border-top: 1px solid var(--line-warm);
         flex-direction: column;
         align-items: stretch;
-        padding: 1rem;
+        padding: 0.5rem 0 0.75rem;
         gap: 0;
+        margin-left: 0;
     }
 
     .header-nav.active {
@@ -786,8 +835,17 @@ a:focus {
     }
 
     .nav-link {
-        padding: 0.75rem 1rem;
+        padding: 0.85rem 0.25rem;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
         border-bottom: 1px solid var(--line-warm);
+        box-shadow: none;
+    }
+
+    .nav-link[aria-current="page"] {
+        box-shadow: none;
+        color: var(--navy-base);
     }
 
     .nav-link:last-child {
@@ -796,6 +854,19 @@ a:focus {
 
     .nav-toggle {
         display: flex;
+    }
+
+    .header-cta {
+        margin-left: auto;
+    }
+
+    .roadmap-grid,
+    .cycle-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .cycle-step:not(:last-child)::after {
+        content: none;
     }
 
     .hero-accent {
@@ -834,6 +905,31 @@ a:focus {
     .footer-content {
         flex-direction: column;
         text-align: center;
+    }
+
+    .footer-nav {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 1024px) {
+    .header-nav {
+        gap: 0.85rem;
+    }
+
+    .nav-link {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 960px) {
+    .roadmap-grid,
+    .cycle-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .cycle-step:not(:last-child)::after {
+        content: none;
     }
 }
 
@@ -1214,6 +1310,164 @@ a:focus {
     font-size: 1.1rem;
     color: var(--ink-muted);
     line-height: 1.7;
+}
+
+/* Employer roadmap */
+.roadmap-section {
+    padding: clamp(4rem, 10vw, 6rem) 0;
+    background-color: var(--paper);
+}
+
+.roadmap-intro {
+    max-width: 40rem;
+    font-size: 1.1rem;
+    color: var(--ink-muted);
+    line-height: 1.7;
+    margin: -1.5rem 0 2.5rem;
+}
+
+.roadmap-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.roadmap-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--paper-bright);
+    border: 1px solid var(--line-warm);
+    border-radius: 2px;
+    padding: 1.75rem 1.5rem 1.5rem;
+    min-height: 100%;
+}
+
+.roadmap-number {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--gold-dark);
+    margin-bottom: 0.85rem;
+    font-family: 'Source Sans 3', sans-serif;
+}
+
+.roadmap-card h3 {
+    font-size: clamp(1.2rem, 2vw, 1.45rem);
+    margin-bottom: 0.5rem;
+}
+
+.roadmap-offer {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--navy-base);
+    margin-bottom: 0.85rem;
+}
+
+.roadmap-card p {
+    color: var(--ink-muted);
+    line-height: 1.7;
+}
+
+.roadmap-card p:last-of-type {
+    margin-bottom: 1.5rem;
+}
+
+.roadmap-card .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* PRisMA cycle strip */
+.cycle-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    list-style: none;
+    margin: 0 0 2rem;
+    padding: 0;
+    counter-reset: none;
+}
+
+.cycle-step {
+    background-color: var(--paper);
+    border: 1px solid var(--line-warm);
+    border-radius: 2px;
+    padding: 1.5rem 1.35rem;
+    position: relative;
+}
+
+.cycle-step:not(:last-child)::after {
+    content: "→";
+    position: absolute;
+    right: -1.05rem;
+    top: 1.35rem;
+    color: var(--gold-dark);
+    font-weight: 700;
+    z-index: 1;
+}
+
+.cycle-stage {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-bottom: 0.65rem;
+    font-family: 'Source Sans 3', sans-serif;
+}
+
+.cycle-step p {
+    margin-bottom: 0;
+    color: var(--ink-muted);
+    line-height: 1.65;
+}
+
+.cycle-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.5rem;
+}
+
+.cycle-quiet {
+    color: var(--navy-base);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.cycle-quiet:hover {
+    color: var(--gold-dark);
+}
+
+.cycle-quiet:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
+/* Footer navigation */
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    justify-content: center;
+}
+
+.footer-nav a {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.footer-nav a:hover {
+    color: var(--gold);
+}
+
+.footer-nav a:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
 }
 
 .contact-section .contact-content {

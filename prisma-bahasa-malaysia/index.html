@@ -43,15 +43,16 @@
                         <img src="/ecs-header-lockup-light.svg" alt="ECS Training &amp; Consultancy" height="44" class="header-logo">
                     </a>
                 </div>
-                <nav class="header-nav" id="headerNav">
+                <nav class="header-nav" id="headerNav" aria-label="Primary">
+                    <a href="/prisma-assessment/" class="nav-link">PRisMA Assessment</a>
+                    <a href="/courses/" class="nav-link">Courses</a>
+                    <a href="/is-prisma-mandatory-malaysia/" class="nav-link" aria-current="page">PRisMA Guide</a>
                     <a href="/#credentials" class="nav-link">Credentials</a>
-                    <a href="/courses/" class="nav-link">Solutions</a>
-                    <a href="/#contact" class="nav-link">Contact</a>
                 </nav>
                 <div class="header-cta">
                     <a href="/#contact" class="btn btn-primary-small">Enquire</a>
                 </div>
-                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-controls="headerNav" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -109,7 +110,7 @@
                     <div class="explainer-cta">
                         <a class="btn btn-primary" href="/prisma-assessment/">Penilaian PRisMA di ECS Training</a>
                         <a class="btn btn-secondary" href="/courses/workplace-resilience-leo26/">Kursus Workplace Resilience</a>
-                        <a class="btn btn-secondary" href="/#contact">Hubungi ECS</a>
+                        <a class="btn btn-secondary" href="/#contact">Enquire</a>
                     </div>
                     <p>Anda juga boleh e-mel <a href="mailto:info@ecstraining.com.my">info@ecstraining.com.my</a>. Kami biasanya membalas dalam tempoh tiga hari bekerja.</p>
                 </div>
@@ -124,6 +125,12 @@
                     <p class="footer-legal">ECS Training & Consultancy Sdn. Bhd. · 202601002650 (1664747-T)</p>
                     <p class="footer-year">&copy; 2026</p>
                 </div>
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="/prisma-assessment/">PRisMA Assessment</a>
+                    <a href="/courses/">Courses</a>
+                    <a href="/is-prisma-mandatory-malaysia/">PRisMA Guide</a>
+                    <a href="/#credentials">Credentials</a>
+                </nav>
                 <div class="footer-contact">
                     <a href="mailto:info@ecstraining.com.my">info@ecstraining.com.my</a>
                 </div>
@@ -211,14 +218,16 @@
         const headerNav = document.getElementById('headerNav');
 
         navToggle.addEventListener('click', () => {
-            headerNav.classList.toggle('active');
+            const open = headerNav.classList.toggle('active');
             navToggle.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
 
         document.querySelectorAll('.nav-link').forEach(link => {
             link.addEventListener('click', () => {
                 headerNav.classList.remove('active');
                 navToggle.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
             });
         });
 

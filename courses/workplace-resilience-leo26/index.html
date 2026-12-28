@@ -43,15 +43,16 @@
                         <img src="/ecs-header-lockup-light.svg" alt="ECS Training &amp; Consultancy" height="44" class="header-logo">
                     </a>
                 </div>
-                <nav class="header-nav" id="headerNav">
+                <nav class="header-nav" id="headerNav" aria-label="Primary">
+                    <a href="/prisma-assessment/" class="nav-link">PRisMA Assessment</a>
+                    <a href="/courses/" class="nav-link" aria-current="page">Courses</a>
+                    <a href="/is-prisma-mandatory-malaysia/" class="nav-link">PRisMA Guide</a>
                     <a href="/#credentials" class="nav-link">Credentials</a>
-                    <a href="/courses/" class="nav-link">Solutions</a>
-                    <a href="/#contact" class="nav-link">Contact</a>
                 </nav>
                 <div class="header-cta">
-                    <a href="mailto:info@ecstraining.com.my" class="btn btn-primary-small">Enquire</a>
+                    <a href="/#contact" class="btn btn-primary-small">Enquire</a>
                 </div>
-                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-controls="headerNav" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -66,7 +67,7 @@
             <nav class="breadcrumb" aria-label="Breadcrumb">
                 <a href="/" class="breadcrumb-link">Home</a>
                 <span class="breadcrumb-separator">→</span>
-                <a href="/courses/" class="breadcrumb-link">Solutions</a>
+                <a href="/courses/" class="breadcrumb-link">Courses</a>
                 <span class="breadcrumb-separator">→</span>
                 <span class="breadcrumb-current">Workplace Resilience + LEO26</span>
             </nav>
@@ -124,21 +125,21 @@
                     <p><a href="/is-prisma-mandatory-malaysia/">Further reading: Is PRisMA mandatory in Malaysia?</a></p>
 
                     <h2>Who This Is For</h2>
-                    <p>This course is designed for employees at all levels who want to develop workplace resilience skills while their organization addresses psychosocial risk screening requirements. Suitable for general staff, team leaders, and supervisors.</p>
+                    <p>This course is designed for employees at all levels who want to develop workplace resilience skills while their organisation addresses psychosocial risk screening requirements. Suitable for general staff, team leaders, and supervisors.</p>
 
                     <div class="course-cta-box">
                         <h3>Ready to enquire?</h3>
-                        <p>Contact us to discuss scheduling this HRD Corp claimable course for your organization.</p>
-                        <a href="mailto:info@ecstraining.com.my" class="btn btn-primary">Email info@ecstraining.com.my</a>
+                        <p>Tell us you want this HRD Corp claimable course and we will reply with a proposal.</p>
+                        <a href="/#contact" class="btn btn-primary">Enquire</a>
                     </div>
                 </div>
 
                 <div class="course-detail-footer">
                     <div class="related-courses">
-                        <h3>Other Solutions</h3>
+                        <h3>Other courses</h3>
                         <p>Explore our executive leadership programme: <a href="/courses/earned-leadership/">Earned Leadership™</a></p>
                         <p>Also see the <a href="/prisma-assessment/">full PRisMA cycle (Stages I–III)</a>.</p>
-                        <p><a href="/courses/">View all solutions</a></p>
+                        <p><a href="/courses/">View all courses</a></p>
                     </div>
                 </div>
             </div>
@@ -153,6 +154,12 @@
                     <p class="footer-legal">ECS Training & Consultancy Sdn. Bhd. · 202601002650 (1664747-T)</p>
                     <p class="footer-year">&copy; 2026</p>
                 </div>
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="/prisma-assessment/">PRisMA Assessment</a>
+                    <a href="/courses/">Courses</a>
+                    <a href="/is-prisma-mandatory-malaysia/">PRisMA Guide</a>
+                    <a href="/#credentials">Credentials</a>
+                </nav>
                 <div class="footer-contact">
                     <a href="mailto:info@ecstraining.com.my">info@ecstraining.com.my</a>
                 </div>
@@ -237,8 +244,9 @@
         const headerNav = document.getElementById('headerNav');
         
         navToggle.addEventListener('click', () => {
-            headerNav.classList.toggle('active');
+            const open = headerNav.classList.toggle('active');
             navToggle.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
 
         // Close mobile nav when clicking a link
@@ -246,6 +254,7 @@
             link.addEventListener('click', () => {
                 headerNav.classList.remove('active');
                 navToggle.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
             });
         });
 
