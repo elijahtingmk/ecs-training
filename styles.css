@@ -426,7 +426,7 @@ a:focus {
 
 /* Credentials Section */
 .credentials {
-    padding: clamp(3rem, 8vw, 5rem) 0;
+    padding: clamp(2.5rem, 6vw, 3.5rem) 0;
     background-color: var(--navy-base);
     color: var(--paper-bright);
 }
@@ -1314,8 +1314,12 @@ a:focus {
 
 /* Employer roadmap */
 .roadmap-section {
-    padding: clamp(4rem, 10vw, 6rem) 0;
+    padding: clamp(3rem, 7vw, 4.25rem) 0;
     background-color: var(--paper);
+}
+
+.roadmap-section .section-title {
+    margin-bottom: 1.25rem;
 }
 
 .roadmap-intro {
@@ -1323,7 +1327,7 @@ a:focus {
     font-size: 1.1rem;
     color: var(--ink-muted);
     line-height: 1.7;
-    margin: -1.5rem 0 2.5rem;
+    margin: 0 0 1.75rem;
 }
 
 .roadmap-grid {
@@ -1382,7 +1386,7 @@ a:focus {
 .cycle-strip {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.25rem;
+    gap: 2rem;
     list-style: none;
     margin: 0 0 2rem;
     padding: 0;
@@ -1400,8 +1404,9 @@ a:focus {
 .cycle-step:not(:last-child)::after {
     content: "→";
     position: absolute;
-    right: -1.05rem;
-    top: 1.35rem;
+    right: -1.45rem;
+    top: 50%;
+    transform: translateY(-50%);
     color: var(--gold-dark);
     font-weight: 700;
     z-index: 1;
@@ -1770,5 +1775,24 @@ a:focus {
 
     .explainer-table {
         min-width: 36rem;
+    }
+}
+
+/* Keep stacked layouts after the desktop grid rules above. */
+@media (max-width: 960px) {
+    .roadmap-grid,
+    .cycle-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .cycle-step:not(:last-child)::after {
+        content: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .roadmap-card .btn,
+    .cycle-actions .btn {
+        width: 100%;
     }
 }
