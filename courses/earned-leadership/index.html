@@ -43,15 +43,16 @@
                         <img src="/ecs-header-lockup-light.svg" alt="ECS Training &amp; Consultancy" height="44" class="header-logo">
                     </a>
                 </div>
-                <nav class="header-nav" id="headerNav">
+                <nav class="header-nav" id="headerNav" aria-label="Primary">
+                    <a href="/prisma-assessment/" class="nav-link">PRisMA Assessment</a>
+                    <a href="/courses/" class="nav-link" aria-current="page">Courses</a>
+                    <a href="/is-prisma-mandatory-malaysia/" class="nav-link">PRisMA Guide</a>
                     <a href="/#credentials" class="nav-link">Credentials</a>
-                    <a href="/courses/" class="nav-link">Solutions</a>
-                    <a href="/#contact" class="nav-link">Contact</a>
                 </nav>
                 <div class="header-cta">
-                    <a href="mailto:info@ecstraining.com.my" class="btn btn-primary-small">Enquire</a>
+                    <a href="/#contact" class="btn btn-primary-small">Enquire</a>
                 </div>
-                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-controls="headerNav" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -66,7 +67,7 @@
             <nav class="breadcrumb" aria-label="Breadcrumb">
                 <a href="/" class="breadcrumb-link">Home</a>
                 <span class="breadcrumb-separator">→</span>
-                <a href="/courses/" class="breadcrumb-link">Solutions</a>
+                <a href="/courses/" class="breadcrumb-link">Courses</a>
                 <span class="breadcrumb-separator">→</span>
                 <span class="breadcrumb-current">Earned Leadership™</span>
             </nav>
@@ -116,7 +117,7 @@
                     
                     <div class="pillar-section">
                         <h3>Decision</h3>
-                        <p>Learn to allocate decision rights clearly under uncertainty and change. Leaders practice making judgment calls before outcomes are known, developing confidence in ambiguous situations where traditional frameworks fall short.</p>
+                        <p>Learn to allocate decision rights clearly under uncertainty and change. Leaders practise making judgment calls before outcomes are known, developing confidence in ambiguous situations where traditional frameworks fall short.</p>
                     </div>
 
                     <div class="pillar-section">
@@ -141,20 +142,20 @@
                     </ul>
 
                     <h2>Who This Is For</h2>
-                    <p>Earned Leadership™ is designed for executives, senior leaders, and rising managers who need to lead through uncertainty and change. Ideal for those who recognize that leadership is about judgment exercised before outcomes are known, not authority derived from title alone.</p>
+                    <p>Earned Leadership™ is designed for executives, senior leaders, and rising managers who need to lead through uncertainty and change. Ideal for those who recognise that leadership is about judgment exercised before outcomes are known, not authority derived from title alone.</p>
 
                     <div class="course-cta-box course-cta-dark">
-                        <h3>Interested in bringing Earned Leadership™ to your organization?</h3>
-                        <p>Contact us to discuss how this executive programme can develop leadership capacity within your team.</p>
-                        <a href="mailto:info@ecstraining.com.my" class="btn btn-secondary-light">Email info@ecstraining.com.my</a>
+                        <h3>Interested in bringing Earned Leadership™ to your organisation?</h3>
+                        <p>Tell us you want this executive programme and we will reply with a proposal.</p>
+                        <a href="/#contact" class="btn btn-secondary-light">Enquire</a>
                     </div>
                 </div>
 
                 <div class="course-detail-footer course-footer-dark">
                     <div class="related-courses">
-                        <h3>Other Solutions</h3>
-                        <p>Also see: <a href="/courses/workplace-resilience-leo26/">Workplace Resilience + LEO26</a></p>
-                        <p><a href="/courses/">View all solutions</a></p>
+                        <h3>Other courses</h3>
+                        <p>Also see: <a href="/courses/workplace-resilience-leo26/">Workplace Resilience for Psychosocial Risk</a></p>
+                        <p><a href="/courses/">View all courses</a></p>
                     </div>
                 </div>
             </div>
@@ -169,6 +170,12 @@
                     <p class="footer-legal">ECS Training & Consultancy Sdn. Bhd. · 202601002650 (1664747-T)</p>
                     <p class="footer-year">&copy; 2026</p>
                 </div>
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="/prisma-assessment/">PRisMA Assessment</a>
+                    <a href="/courses/">Courses</a>
+                    <a href="/is-prisma-mandatory-malaysia/">PRisMA Guide</a>
+                    <a href="/#credentials">Credentials</a>
+                </nav>
                 <div class="footer-contact">
                     <a href="mailto:info@ecstraining.com.my">info@ecstraining.com.my</a>
                 </div>
@@ -253,8 +260,9 @@
         const headerNav = document.getElementById('headerNav');
         
         navToggle.addEventListener('click', () => {
-            headerNav.classList.toggle('active');
+            const open = headerNav.classList.toggle('active');
             navToggle.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
 
         // Close mobile nav when clicking a link
@@ -262,6 +270,7 @@
             link.addEventListener('click', () => {
                 headerNav.classList.remove('active');
                 navToggle.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
             });
         });
 

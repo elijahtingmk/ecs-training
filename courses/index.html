@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Browse ECS Training & Consultancy's HRD Corp claimable course catalogue: Workplace Resilience for Psychosocial Risk (includes PRisMA Stage I screen (LEO26)), and Earned Leadership™ executive programme.">
-    <title>Solutions | ECS Training & Consultancy</title>
+    <title>Courses | ECS Training & Consultancy</title>
     <link rel="canonical" href="https://ecstraining.com.my/courses/">
     
     <!-- Favicon -->
@@ -18,7 +18,7 @@
     
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Solutions | ECS Training & Consultancy">
+    <meta property="og:title" content="Courses | ECS Training & Consultancy">
     <meta property="og:description" content="Browse ECS Training & Consultancy's HRD Corp claimable course catalogue: Workplace Resilience for Psychosocial Risk (includes PRisMA Stage I screen (LEO26)), and Earned Leadership™ executive programme.">
     <meta property="og:url" content="https://ecstraining.com.my/courses/">
     <meta property="og:image" content="https://ecstraining.com.my/og-image.png">
@@ -28,7 +28,7 @@
     
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Solutions | ECS Training & Consultancy">
+    <meta name="twitter:title" content="Courses | ECS Training & Consultancy">
     <meta name="twitter:description" content="Browse ECS Training & Consultancy's HRD Corp claimable course catalogue: Workplace Resilience for Psychosocial Risk (includes PRisMA Stage I screen (LEO26)), and Earned Leadership™ executive programme.">
     <meta name="twitter:image" content="https://ecstraining.com.my/og-image.png">
 </head>
@@ -43,15 +43,16 @@
                         <img src="/ecs-header-lockup-light.svg" alt="ECS Training &amp; Consultancy" height="44" class="header-logo">
                     </a>
                 </div>
-                <nav class="header-nav" id="headerNav">
+                <nav class="header-nav" id="headerNav" aria-label="Primary">
+                    <a href="/prisma-assessment/" class="nav-link">PRisMA Assessment</a>
+                    <a href="/courses/" class="nav-link" aria-current="page">Courses</a>
+                    <a href="/is-prisma-mandatory-malaysia/" class="nav-link">PRisMA Guide</a>
                     <a href="/#credentials" class="nav-link">Credentials</a>
-                    <a href="/courses/" class="nav-link">Solutions</a>
-                    <a href="/#contact" class="nav-link">Contact</a>
                 </nav>
                 <div class="header-cta">
-                    <a href="mailto:info@ecstraining.com.my" class="btn btn-primary-small">Enquire</a>
+                    <a href="/#contact" class="btn btn-primary-small">Enquire</a>
                 </div>
-                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-controls="headerNav" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -66,7 +67,7 @@
             <nav class="breadcrumb" aria-label="Breadcrumb">
                 <a href="/" class="breadcrumb-link">Home</a>
                 <span class="breadcrumb-separator">→</span>
-                <span class="breadcrumb-current">Solutions</span>
+                <span class="breadcrumb-current">Courses</span>
             </nav>
         </div>
     </section>
@@ -76,9 +77,9 @@
         <div class="container">
             <h1 class="page-title">
                 <span class="page-kicker">Training Catalogue</span>
-                Our Solutions
+                Our Courses
             </h1>
-            <p class="catalogue-intro">ECS Training & Consultancy offers workplace resilience training, PTP-led psychosocial risk compliance engagements, and executive leadership development. Browse our current solutions below — note that the full PRisMA cycle is a separate compliance engagement, while the half-day Workplace Resilience course and Earned Leadership™ are HRD Corp claimable programmes.</p>
+            <p class="catalogue-intro">ECS Training &amp; Consultancy offers workplace resilience training, PTP-led psychosocial risk compliance engagements, and executive leadership development. The half-day Workplace Resilience course and Earned Leadership™ are HRD Corp claimable programmes. The full PRisMA cycle is a separate compliance engagement.</p>
             
             <div class="course-cards">
                 <!-- Course A: Workplace Resilience -->
@@ -150,9 +151,9 @@
     <section class="cta-section">
         <div class="container">
             <div class="cta-content">
-                <h2>Have questions about our solutions?</h2>
-                <p>Contact us to discuss how our training programmes can support your organizational development goals.</p>
-                <a href="mailto:info@ecstraining.com.my" class="btn btn-primary">Email us at info@ecstraining.com.my</a>
+                <h2>Have questions about our courses?</h2>
+                <p>Tell us the programme you want and we will reply with a proposal.</p>
+                <a href="/#contact" class="btn btn-primary">Enquire</a>
             </div>
         </div>
     </section>
@@ -165,6 +166,12 @@
                     <p class="footer-legal">ECS Training & Consultancy Sdn. Bhd. · 202601002650 (1664747-T)</p>
                     <p class="footer-year">&copy; 2026</p>
                 </div>
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="/prisma-assessment/">PRisMA Assessment</a>
+                    <a href="/courses/">Courses</a>
+                    <a href="/is-prisma-mandatory-malaysia/">PRisMA Guide</a>
+                    <a href="/#credentials">Credentials</a>
+                </nav>
                 <div class="footer-contact">
                     <a href="mailto:info@ecstraining.com.my">info@ecstraining.com.my</a>
                 </div>
@@ -209,7 +216,7 @@
                 "@type": "WebPage",
                 "@id": "https://ecstraining.com.my/courses/#webpage",
                 "url": "https://ecstraining.com.my/courses/",
-                "name": "Solutions | ECS Training & Consultancy",
+                "name": "Courses | ECS Training & Consultancy",
                 "description": "Browse ECS Training & Consultancy's HRD Corp claimable course catalogue: Workplace Resilience for Psychosocial Risk (includes PRisMA Stage I screen (LEO26)), and Earned Leadership™ executive programme.",
                 "isPartOf": {
                     "@id": "https://ecstraining.com.my/#website"
@@ -237,8 +244,9 @@
         const headerNav = document.getElementById('headerNav');
         
         navToggle.addEventListener('click', () => {
-            headerNav.classList.toggle('active');
+            const open = headerNav.classList.toggle('active');
             navToggle.classList.toggle('active');
+            navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
 
         // Close mobile nav when clicking a link
@@ -246,6 +254,7 @@
             link.addEventListener('click', () => {
                 headerNav.classList.remove('active');
                 navToggle.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
             });
         });
 
